@@ -36,7 +36,7 @@
 | `maxBlockSize` | 1,000,000 bytes |
 | `maxStateGrowth` | 3,000,000 bytes per block |
 | `maxNumberOfTransactionsPerBlock` | 5,000 |
-| Total supply | 1,838,362,566,600 |
+| Total supply | 1,838,361,518,024 |
 
 Check these against the live node with
 `curl -s localhost:8080/api/chain/spec --user "$(cat <root>/chains/Nexus/.cookie)"`.
